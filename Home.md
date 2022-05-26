@@ -28,10 +28,10 @@ We hope this program will help you concentrate on studies Not perfect now.
 ## How to install
 **Development Environment**
 
-> Python version : Python 3.9
-> Opencv_python_4.5.5.64
-> PyQT5_5.15.4
-> PyQTDesigner_5.14.1
+> Python version : Python 3.9  
+> Opencv_python_4.5.5.64  
+> PyQT5_5.15.4  
+> PyQTDesigner_5.14.1  
 
 **※ You have to use WebCam for Studium**
 
